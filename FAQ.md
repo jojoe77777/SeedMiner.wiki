@@ -16,7 +16,7 @@ Yes. The automatic functionality has been removed, it does not read from advance
 
 ![](https://i.imgur.com/Jm1YIMM.png)
 
-6. If you use windowed, enable , enable "Unfocused mode
+6. If you use windowed, enable , enable "Unfocused mode"
 
 7. Set your hotkeys. Type in the name of the hotkey, from the [list of valid hotkeys here](https://github.com/btsdev/global_hotkeys#list-of-the-available-keys), then restart SeedMiner
 
