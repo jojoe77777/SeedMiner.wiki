@@ -38,7 +38,7 @@ This can be used to find fortresses post-bastion. If you want your game to squis
 
 
 ## Why does SeedMiner not run?
-If SeedMiner crashes when you try to run it, try deleting C:\Users\XXX\.mcResetSettings.json
+If SeedMiner crashes when you try to run it, try deleting C:/Users/XXX/.mcResetSettings.json
 
 ## Why does the reset hotkey not work?
 Make sure that you have the correct saves path set in SeedMiner
