@@ -1,3 +1,24 @@
+# SeedMiner is not allowed currently under RSG leaderboard rules
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### What is SeedMiner?
 SeedMiner is a program that automatically resets Minecraft worlds, until you spawn in a biome you have selected.
 ### Is it allowed for speedrunning?
