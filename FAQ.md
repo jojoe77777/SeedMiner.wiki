@@ -4,8 +4,6 @@ Due to rule changes for speedrunning, it now only provides a macro for resetting
 ### Is it allowed for speedrunning?
 Yes. The automatic functionality has been removed, it does not read from advancements files or F3. All resets are manually triggered by the runner.
 
-![](https://i.imgur.com/SVmZ8Zv.png)
-
 ### How do I install it?
 1. Download the [latest version](https://github.com/jojoe77777/SeedMiner/releases/latest/download/SeedMiner.zip)
 2. Run SeedMiner.exe
